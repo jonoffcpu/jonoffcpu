@@ -58,7 +58,7 @@ jobs:
       # The default (enhanced) cache provider is free for public repositories. It saves the Gradle User
       # Home, the local build cache included, only from the default branch; other runs restore it read-only.
       # Every build publishes a Build Scan, and a failed one is summarized on the pull request.
-      - uses: gradle/actions/setup-gradle@9c971963bec38e04b3d30dcc455b5382be2fdbfb # v6.3.0
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
         with:
           cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
           build-scan-publish: true
@@ -132,7 +132,7 @@ jobs:
       # The default (enhanced) cache provider is free for public repositories. It saves the Gradle User
       # Home, the local build cache included, only from the default branch; other runs restore it read-only.
       # Every build publishes a Build Scan, and a failed one is summarized on the pull request.
-      - uses: gradle/actions/setup-gradle@9c971963bec38e04b3d30dcc455b5382be2fdbfb # v6.3.0
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
         with:
           cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
           build-scan-publish: true
@@ -149,7 +149,7 @@ jobs:
         id: buildx
         with:
           use: false
-      - uses: crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487 # v4.0.0
+      - uses: crazy-max/ghaction-github-runtime@878d8b7a6623bf7103d29f99dc61bf060c1253a5 # v4.1.0
       # nativeTest builds the job's bundle and runs only the tests that need it;
       # the JVM tests ran once, in unit-tests. The host-native tests load the
       # bundle into the test JVM: directly for glibc, and in an Alpine container
@@ -202,7 +202,7 @@ jobs:
       # The default (enhanced) cache provider is free for public repositories. It saves the Gradle User
       # Home, the local build cache included, only from the default branch; other runs restore it read-only.
       # Every build publishes a Build Scan, and a failed one is summarized on the pull request.
-      - uses: gradle/actions/setup-gradle@9c971963bec38e04b3d30dcc455b5382be2fdbfb # v6.3.0
+      - uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6.4.1
         with:
           cache-encryption-key: ${{ secrets.GRADLE_ENCRYPTION_KEY }}
           build-scan-publish: true
